@@ -259,6 +259,9 @@ a { color: inherit; }
 .review { background: var(--surface); border: 1px solid var(--line); border-radius: 22px; padding: 26px; display: grid; gap: 18px; align-content: start; }
 .review-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
 .review-head .profile { color: var(--ink-soft); font-size: 0.92rem; margin-top: 4px; }
+.who-box { display: flex; align-items: center; gap: 16px; min-width: 0; }
+.avatar { flex: none; width: 76px; height: 76px; border-radius: 50%; object-fit: cover; border: 3px solid var(--tint); background: var(--tint); }
+.avatar.initial { display: grid; place-items: center; font: 800 1.8rem var(--font-display); color: var(--accent); }
 .score, .t { display: inline-flex; align-items: center; gap: 6px; border-radius: 999px; padding: 5px 12px; font-size: 0.85rem; font-weight: 700; white-space: nowrap; }
 .score, .t.ok { background: color-mix(in srgb, var(--ok) 14%, var(--surface)); color: color-mix(in srgb, var(--ok) 65%, var(--ink)); }
 .t.soon { background: color-mix(in srgb, var(--cal-work) 14%, var(--surface)); color: color-mix(in srgb, var(--cal-work) 60%, var(--ink)); }
@@ -474,9 +477,12 @@ footer .team { display: flex; flex-wrap: wrap; gap: 4px 16px; }
       <div class="reviews">
         <article class="review">
           <div class="review-head">
-            <div>
-              <h3>Rafa</h3>
-              <p class="profile">21 años · 3 correos</p>
+            <div class="who-box">
+              <img class="avatar" src="rafa.jpg" alt="Foto de Rafa, estudiante de U-tad entrevistado, sentado en una mesa de la universidad" width="76" height="76" loading="lazy">
+              <div>
+                <h3>Rafa</h3>
+                <p class="profile">21 años · 3 correos</p>
+              </div>
             </div>
             <span class="score"><span class="sr-only">Nota: </span>3,5/5</span>
           </div>
@@ -488,9 +494,12 @@ footer .team { display: flex; flex-wrap: wrap; gap: 4px 16px; }
         </article>
         <article class="review">
           <div class="review-head">
-            <div>
-              <h3>Dani</h3>
-              <p class="profile">21 años · 5 correos</p>
+            <div class="who-box">
+              <span class="avatar initial" aria-hidden="true">D</span>
+              <div>
+                <h3>Dani</h3>
+                <p class="profile">21 años · 5 correos</p>
+              </div>
             </div>
             <span class="score"><span class="sr-only">Nota: </span>4/5</span>
           </div>
